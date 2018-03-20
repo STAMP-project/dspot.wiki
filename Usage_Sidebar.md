@@ -5,3 +5,4 @@
 * [Properties](https://github.com/STAMP-project/dspot/wiki/Properties)
 * [Detailed options](https://github.com/STAMP-project/dspot/wiki/Detailed-options)
 * [API](https://github.com/STAMP-project/dspot/wiki/API)
+* [Misc](https://github.com/STAMP-project/dspot/wiki/Misc)
