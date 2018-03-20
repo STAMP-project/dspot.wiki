@@ -1,0 +1,5 @@
+* [Home](https://github.com/STAMP-project/dspot/wiki)
+* [Getting started example](https://github.com/STAMP-project/dspot/wiki/Getting-Started-example)
+* [Running on your project](https://github.com/STAMP-project/dspot/wiki/Running-on-your-project)
+* [Command line](https://github.com/STAMP-project/dspot/wiki/Command-line)
+* [Properties](https://github.com/STAMP-project/dspot/wiki/Properties)
