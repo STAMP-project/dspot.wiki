@@ -1,5 +1,3 @@
-# Available Properties (out of date)
-
 Here is the list of configuration properties of DSpot:
 
 * required properties:
