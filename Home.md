@@ -1,4 +1,4 @@
-# What is Dspot?
+# DSpot: a Test Amplification Tool for Java
 
 DSpot automatically improves existing JUnit test suites.
 It automatically generates new JUnit tests by modifying existing ones.
