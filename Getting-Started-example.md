@@ -1,5 +1,3 @@
-# Getting Started Example
-
 You can download the latest release of **DSpot** [here](https://github.com/STAMP-project/dspot/releases).
 
 To run the provided example, you can run the following command line:
