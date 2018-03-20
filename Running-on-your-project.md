@@ -1,4 +1,3 @@
-# Running **DSpot** on your project
 You need to create a properties file providing information to **DSpot** about where to find sources and more. 
 Let's imagine that we have a **Maven** multimodule project as follows:
 
