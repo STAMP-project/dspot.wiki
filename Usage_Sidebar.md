@@ -3,3 +3,5 @@
 * [Running on your project](https://github.com/STAMP-project/dspot/wiki/Running-on-your-project)
 * [Command line](https://github.com/STAMP-project/dspot/wiki/Command-line)
 * [Properties](https://github.com/STAMP-project/dspot/wiki/Properties)
+* [Detailed options](https://github.com/STAMP-project/dspot/wiki/Detailed-options)
+* [API](https://github.com/STAMP-project/dspot/wiki/API)
